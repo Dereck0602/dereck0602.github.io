@@ -1,22 +1,9 @@
-# main links links
 main:
+  - title: "Home"
+    url: "https://dereck0602.github.io/"
   - title: "Publications"
-    url: /publications/
-
-  - title: "Talks"
-    url: /talks/    
-
-  - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
+    url: "https://dereck0602.github.io/#publications"
+  - title: "Experience"
+    url: "https://dereck0602.github.io/#experience"
   - title: "CV"
-    url: /cv/
-    
-  - title: "Guide"
-    url: /markdown/
+    url: "https://dereck0602.github.io/assets/homepage/Yixin_Ji_Public_CV.pdf"

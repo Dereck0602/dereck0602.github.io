@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="纪一心，苏州大学博士研究生。研究方向包括大语言模型高效推理、测试时计算和大语言模型智能体。">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="纪一心｜学术主页">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="纪一心，苏州大学博士研究生。研究方向包括大语言模型高效推理、测试时计算和大语言模型智能体。">
+  <meta property="og:url" content="https://dereck0602.github.io/zh.html">
+  <link rel="alternate" hreflang="en" href="https://dereck0602.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://dereck0602.github.io/zh.html">
+  <title>纪一心｜学术主页</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231d3656'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='sans-serif' font-size='29' fill='%23fff'%3EYJ%3C/text%3E%3C/svg%3E">
+  <style>:root {
+  color-scheme: light;
+  --ink: #242c34;
+  --heading: #1b3045;
+  --muted: #52616f;
+  --link: #245789;
+  --line: #dce3eb;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", system-ui, sans-serif;
+}
+html[lang="zh-CN"] { --sans: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 20px; }
+body { margin: 0; background: #fff; color: var(--ink); font: 15px/1.58 var(--sans); }
+h1, h2, h3 { line-height: 1.25; color: var(--heading); margin: 0; }
+p, figure { margin: 0; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #163a60; }
+:focus-visible { outline: 2px solid #2865a3; outline-offset: 3px; }
+.shell { width: min(880px, calc(100% - 48px)); margin-inline: auto; }
+.skip { position: absolute; z-index: 1; inset: 8px auto auto 12px; transform: translateY(-150%); padding: 5px 9px; background: #fff; }
+.skip:focus { transform: translateY(0); }
+
+.masthead { border-bottom: 1px solid var(--line); }
+.topbar { min-height: 54px; display: flex; justify-content: space-between; align-items: center; gap: 6px 22px; padding-block: 6px; }
+.brand { color: var(--heading); font-size: .98rem; font-weight: 650; text-decoration: none; white-space: nowrap; }
+nav { display: flex; flex-wrap: wrap; gap: 2px 20px; align-items: center; font-size: .88rem; }
+nav a { text-decoration: none; padding-block: 5px; }
+nav a:hover { text-decoration: underline; }
+nav .language-switch { border-inline-start: 1px solid var(--line); padding-inline-start: 13px; font-weight: 600; }
+
+.intro { display: grid; grid-template-columns: 128px minmax(0, 1fr); align-items: start; gap: 26px; padding-block: 33px 24px; }
+.portrait { margin: 2px 0 0; width: 100%; }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 3px; }
+.intro-copy h1 { font-size: clamp(2rem, 4vw, 2.4rem); letter-spacing: -.035em; font-weight: 650; }
+.name-alt { display: inline-block; margin-inline-start: 6px; white-space: nowrap; color: var(--muted); font-size: .46em; letter-spacing: 0; font-weight: 500; vertical-align: 12%; }
+.affiliation { margin-top: 4px; color: var(--muted); font-size: .91rem; }
+.bio { max-width: 68ch; margin-top: 9px; }
+.profile-links { display: flex; flex-wrap: wrap; gap: 2px 18px; align-items: baseline; margin-top: 9px; font-size: .9rem; }
+.profile-links a { display: inline-block; padding: 2px 0; white-space: nowrap; }
+
+.section { border-top: 1px solid var(--line); padding-block: 20px 22px; }
+h2 { font-size: 1.36rem; font-weight: 650; letter-spacing: -.015em; margin-bottom: 9px; }
+.interest-list { margin: 0; padding-inline-start: 1.2em; }
+.interest-list li { margin-block: 3px; padding-inline-start: 2px; }
+.interest-list li::marker { color: #697b8d; }
+.interest-list strong { font-weight: 620; color: var(--heading); }
+
+.citation-note { font-size: .85rem; color: var(--muted); margin-bottom: 8px; }
+
+.year-group { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 9px; padding-block: 9px; border-top: 1px solid var(--line); }
+.year-group h3 { padding-top: 1px; font-size: .92rem; font-weight: 650; }
+.paper-list { min-width: 0; list-style: none; margin: 0; padding: 0; }
+.paper { margin-bottom: 11px; overflow-wrap: anywhere; }
+.paper:last-child { margin-bottom: 0; }
+.paper-title { color: var(--link); font-weight: 620; text-decoration: none; }
+.paper-title:hover, .paper:target .paper-title { text-decoration: underline; }
+.authors { margin-top: 1px; color: var(--muted); font-size: .88rem; }
+.authors strong { color: var(--ink); font-weight: 640; }
+.paper-venue { margin-top: 1px; font-size: .86rem; color: var(--muted); font-style: italic; }
+.paper-resource { margin-inline-start: 8px; font-style: normal; }
+
+.timeline article { display: grid; grid-template-columns: 145px minmax(0, 1fr); gap: 5px 19px; margin-top: 12px; }
+.timeline article:first-child { margin-top: 0; }
+.date { font-size: .86rem; color: var(--muted); }
+.timeline h3 { font-weight: 640; font-size: 1rem; }
+.timeline p { margin-top: 3px; }
+.timeline .role { color: var(--muted); font-size: .9rem; }
+#contact p { margin-bottom: 3px; }
+#contact a { overflow-wrap: anywhere; }
+.footer { border-top: 1px solid var(--line); padding-block: 13px 22px; color: var(--muted); font-size: .81rem; }
+.footer, .footer div { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; }
+
+@media (max-width: 560px) {
+  .shell { width: calc(100% - 34px); }
+  .topbar { min-height: 0; flex-wrap: wrap; padding-block: 9px; }
+  nav { gap: 1px 10px; font-size: .84rem; }
+  nav .language-switch { padding-inline-start: 9px; }
+  .intro { padding-block: 24px 19px; grid-template-columns: 74px minmax(0, 1fr); gap: 2px 14px; }
+  .intro-copy { display: contents; }
+  .portrait { grid-row: 1 / span 2; grid-column: 1; margin-top: 0; }
+  .intro-copy h1 { grid-row: 1; grid-column: 2; align-self: end; font-size: 1.86rem; }
+  .affiliation { grid-row: 2; grid-column: 2; align-self: start; margin-top: 2px; line-height: 1.4; }
+  .bio, .profile-links { grid-column: 1 / -1; margin-top: 8px; }
+  .section { padding-block: 17px 20px; }
+  .year-group, .timeline article { grid-template-columns: minmax(0, 1fr); }
+  .timeline article { margin-top: 14px; }
+}
+
+@media print {
+  .masthead, .footer, .skip { display: none !important; }
+  .shell { width: 100%; }
+  .intro { padding-top: 0; }
+  .paper, .timeline article { break-inside: avoid; }
+  a { color: var(--ink); }
+}
+</style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="masthead">
+    <div class="shell topbar">
+      <a class="brand" href="#top">纪一心</a>
+      <nav aria-label="主导航">
+        <a href="#research">研究方向</a>
+        <a href="#publications">论文</a>
+        <a href="#experience">科研经历</a>
+        <a href="./assets/homepage/Yixin_Ji_Public_CV.pdf">简历 <span aria-hidden="true">↗</span></a>
+        <a class="language-switch" href="./index.html" lang="en" hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="intro" aria-labelledby="intro-title">
+      <figure class="portrait"><img src="data:image/jpeg;base64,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" alt="纪一心的照片" width="299" height="299" fetchpriority="high"></figure>
+      <div class="intro-copy">
+        <h1 id="intro-title">纪一心 <span lang="en" class="name-alt">Yixin Ji</span></h1>
+        <p class="affiliation">苏州大学博士研究生</p>
+        <p class="bio">我师从张民和李俊涛，研究如何让大语言模型用更少的计算资源可靠地推理和执行任务。我预计于 2027 年 6 月毕业。</p>
+        <div class="profile-links" aria-label="学术资料与联系方式">
+          <a href="./assets/homepage/Yixin_Ji_Public_CV.pdf" download>下载英文简历</a>
+          <a href="https://scholar.google.com/citations?user=I3UQhtIAAAAJ">Google Scholar</a>
+          <a href="mailto:jiyixin169@gmail.com">邮箱</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">研究方向</h2>
+      <ul class="interest-list"><li><strong>大语言模型高效推理。</strong> 研究如何通过剪枝和低秩压缩，在尽量保持模型性能的同时降低推理开销。</li><li><strong>测试时计算。</strong> 探索额外计算何时能改善推理，以及模型何时已有足够证据停止推理。</li><li><strong>大语言模型智能体。</strong> 构建面向长程任务的高效、可靠的大语言模型智能体。</li></ul>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="papers-title">
+      <h2 id="papers-title">论文</h2>
+      <div class="bibliography" id="paper-list">
+        <p class="citation-note">* 表示同等贡献。更多论文见 <a href="https://scholar.google.com/citations?user=I3UQhtIAAAAJ">Google Scholar</a>。</p>
+        <section class="year-group" data-group><h3>2026</h3><ul class="paper-list"><li class="paper" data-paper data-date="2026-10"><a class="paper-title" href="https://aclanthology.org/2026.findings-emnlp.929/" lang="en">Think Before You Prune: Selective Self-Generated Calibration for Pruning Large Reasoning Models</a><p class="authors" lang="en">Yang Xiang, <strong>Yixin Ji</strong>, Juntao Li, Min Zhang</p><p class="paper-venue"><span lang="en">Findings of EMNLP 2026</span></p></li><li class="paper" data-paper data-date="2026-09" id="work-survey"><a class="paper-title" href="https://aclanthology.org/2026.cl-3.10/" lang="en">A Survey of Test-time Compute: From Intuitive Inference to Deliberate Reasoning</a><p class="authors" lang="en"><strong>Yixin Ji</strong>, Juntao Li, Yang Xiang, Hai Ye, Kaixin Wu, Kai Yao, Jia Xu, Linjian Mo, Min Zhang</p><p class="paper-venue"><span lang="en">Computational Linguistics, 52(3), 1253–1307, 2026</span> <a class="paper-resource" href="https://github.com/Dereck0602/Awesome_Test_Time_LLMs">延伸阅读</a></p></li><li class="paper" data-paper data-date="2026-07" id="work-early-exit"><a class="paper-title" href="https://aclanthology.org/2026.acl-long.1080/" lang="en">When Is Thinking Enough? Early Exit via Sufficiency Assessment for Efficient Reasoning</a><p class="authors" lang="en">Yang Xiang, <strong>Yixin Ji</strong>, Ruotao Xu, Dan Qiao, Zheming Yang, Juntao Li, Min Zhang</p><p class="paper-venue"><span lang="en">ACL 2026</span></p></li><li class="paper" data-paper data-date="2026-07"><a class="paper-title" href="https://aclanthology.org/2026.findings-acl.877/" lang="en">When to Trust Tools? Adaptive Tool Trust Calibration For Tool-Integrated Math Reasoning</a><p class="authors" lang="en">Ruotao Xu, <strong>Yixin Ji</strong>, Yu Luo, Jinpeng Li, Dong Li, Peifeng Li, Juntao Li, Min Zhang</p><p class="paper-venue"><span lang="en">Findings of ACL 2026</span></p></li><li class="paper" data-paper data-date="2026-07" id="work-homer"><a class="paper-title" href="https://arxiv.org/abs/2607.02588" lang="en">Homer: Understanding Long-form Videos with Hierarchical Memory and Agentic Reasoning</a><p class="authors" lang="en"><strong>Yixin Ji</strong>, Fanghua Ye, Juntao Li, Bo Zhao, Zexuan Qiu, Zhaopeng Tu, Liefeng Bo, Min Zhang</p><p class="paper-venue"><span lang="en">arXiv:2607.02588, 2026</span></p></li><li class="paper" data-paper data-date="2026-04"><a class="paper-title" href="https://arxiv.org/abs/2604.26644v4" lang="en">When to Vote, When to Rewrite: Answer Stability Guides Test-Time Scaling</a><p class="authors" lang="en">Zhimin Lin, <strong>Yixin Ji</strong>, Jinpeng Li, Yu Luo, Dong Li, Min Zhang</p><p class="paper-venue"><span lang="en">arXiv:2604.26644, 2026</span></p></li><li class="paper" data-paper data-date="2026-03"><a class="paper-title" href="https://aclanthology.org/2026.eacl-long.206/" lang="en">GAST: Gradient-aligned Sparse Tuning of Large Language Models with Data-layer Selection</a><p class="authors" lang="en">Kai Yao, Zhenghan Song, Kaixin Wu, Mingjie Zhong, Danzhao Cheng, Zhaorui Tan, <strong>Yixin Ji</strong>, Penglei Gao</p><p class="paper-venue"><span lang="en">EACL 2026</span></p></li></ul></section><section class="year-group" data-group><h3>2025</h3><ul class="paper-list"><li class="paper" data-paper data-date="2025-10"><a class="paper-title" href="https://aclanthology.org/2025.inlg-main.32/" lang="en">Taming the Titans: A Survey of Efficient LLM Inference Serving</a><p class="authors" lang="en">Ranran Zhen, Juntao Li, <strong>Yixin Ji</strong>, Zhenlin Yang, Tong Liu, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang</p><p class="paper-venue"><span lang="en">INLG 2025</span></p></li><li class="paper" data-paper data-date="2025-04" id="work-pruning"><a class="paper-title" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/2ede933e10afa991a10b6f36b6522129-Abstract-Conference.html" lang="en">Beware of Calibration Data for Pruning Large Language Models</a><p class="authors" lang="en"><strong>Yixin Ji</strong>, Yang Xiang, Juntao Li, Qingrong Xia, Ping Li, Xinyu Duan, Zhefeng Wang, Min Zhang</p><p class="paper-venue"><span lang="en">ICLR 2025</span></p></li><li class="paper" data-paper data-date="2025-04"><a class="paper-title" href="https://aclanthology.org/2025.naacl-industry.75/" lang="en">CPRM: A LLM-based Continual Pre-training Framework for Relevance Modeling in Commercial Search</a><p class="authors" lang="en">Kaixin Wu, <strong>Yixin Ji</strong>, Zeyuan Chen, Qiang Wang, Cunxiang Wang, Hong Liu, Baijun Ji, Jia Xu, Zhongyi Liu, Jinjie Gu, Yuan Zhou, Linjian Mo</p><p class="paper-venue"><span lang="en">NAACL 2025 (Industry Track)</span></p></li></ul></section><section class="year-group" data-group><h3>2024</h3><ul class="paper-list"><li class="paper" data-paper data-date="2024-11"><a class="paper-title" href="https://aclanthology.org/2024.findings-emnlp.446/" lang="en">Retrieval and Reasoning on KGs: Integrate Knowledge Graphs into Large Language Models for Complex Question Answering</a><p class="authors" lang="en"><strong>Yixin Ji</strong>, Kaixin Wu, Juntao Li, Wei Chen, Mingjie Zhong, Jia Xu, Min Zhang</p><p class="paper-venue"><span lang="en">Findings of EMNLP 2024</span></p></li><li class="paper" data-paper data-date="2024-11"><a class="paper-title" href="https://aclanthology.org/2024.findings-emnlp.240/" lang="en">Adaptive Feature-based Low-Rank Compression of Large Language Models via Bayesian Optimization</a><p class="authors" lang="en"><strong>Yixin Ji</strong>, Yang Xiang, Juntao Li, Qingrong Xia, Zi Ye, Xinyu Duan, Zhefeng Wang, Kehai Chen, Min Zhang</p><p class="paper-venue"><span lang="en">Findings of EMNLP 2024</span></p></li><li class="paper" data-paper data-date="2024-10"><a class="paper-title" href="https://doi.org/10.1145/3627673.3680052" lang="en">Boosting LLM-based Relevance Modeling with Distribution-Aware Robust Learning</a><p class="authors" lang="en">Hong Liu, Saisai Gong, <strong>Yixin Ji</strong>, Kaixin Wu, Jia Xu, Jinjie Gu</p><p class="paper-venue"><span lang="en">CIKM 2024</span></p></li><li class="paper" data-paper data-date="2024-07"><a class="paper-title" href="https://doi.org/10.1145/3626772.3661364" lang="en">LLMGR: Large Language Model-based Generative Retrieval in Alipay Search</a><p class="authors" lang="en">Chen Wei*, <strong>Yixin Ji*</strong>, Zeyuan Chen, Jia Xu, Zhongyi Liu</p><p class="paper-venue"><span lang="en">SIGIR 2024 (Short Paper)</span></p></li><li class="paper" data-paper data-date="2024-05"><a class="paper-title" href="https://aclanthology.org/2024.lrec-main.602/" lang="en">Exploring and Mitigating Shortcut Learning for Generative Large Language Models</a><p class="authors" lang="en">Zechen Sun, Yisheng Xiao, Juntao Li, <strong>Yixin Ji</strong>, Wenliang Chen, Min Zhang</p><p class="paper-venue"><span lang="en">LREC-COLING 2024</span></p></li></ul></section><section class="year-group" data-group><h3>2023</h3><ul class="paper-list"><li class="paper" data-paper data-date="2023-12"><a class="paper-title" href="https://aclanthology.org/2023.emnlp-main.803/" lang="en">Beware of Model Collapse! Fast and Stable Test-time Adaptation for Robust Question Answering</a><p class="authors" lang="en">Yi Su*, <strong>Yixin Ji*</strong>, Juntao Li, Hai Ye, Min Zhang</p><p class="paper-venue"><span lang="en">EMNLP 2023</span></p></li><li class="paper" data-paper data-date="2023-12"><a class="paper-title" href="https://aclanthology.org/2023.findings-emnlp.545/" lang="en">Isotropic Representation Can Improve Zero-Shot Cross-Lingual Transfer on Multilingual Language Models</a><p class="authors" lang="en"><strong>Yixin Ji</strong>, Jikai Wang, Juntao Li, Hai Ye, Min Zhang</p><p class="paper-venue"><span lang="en">Findings of EMNLP 2023</span></p></li><li class="paper" data-paper data-date="2023-07"><a class="paper-title" href="https://aclanthology.org/2023.findings-acl.889/" lang="en">Early Exit with Disentangled Representation and Equiangular Tight Frame</a><p class="authors" lang="en"><strong>Yixin Ji</strong>, Jikai Wang, Juntao Li, Qiang Chen, Wenliang Chen, Min Zhang</p><p class="paper-venue"><span lang="en">Findings of ACL 2023</span></p></li></ul></section>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">科研经历</h2>
+      <div class="timeline"><article><div class="date">2025 年 12 月 – 2026 年 8 月</div><div><h3>腾讯混元</h3><p class="role">多模态模型部门研究实习生</p><p>参与多模态智能体研究，以第一作者完成 <a href="https://arxiv.org/abs/2607.02588" lang="en">Homer</a>。该工作结合分层记忆与智能体推理，用于长视频理解。</p></div></article><article><div class="date">2023 年 5 月 – 2025 年 11 月</div><div><h3>蚂蚁集团</h3><p class="role">支付宝搜索算法团队研究实习生</p><p>参与生成式检索、搜索相关性和基于检索的生成研究，部分项目成果应用于支付宝搜索。</p></div></article><article><div class="date">2022 年 9 月 – 至今</div><div><h3>苏州大学</h3><p class="role">计算机科学与技术博士研究生</p><p>在张民和李俊涛指导下开展自然语言处理研究，预计于 2027 年 6 月毕业。</p></div></article></div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">联系方式</h2>
+      <p>我关注 2027 年下半年开始的博士后或研究助理岗位，欢迎通过邮件联系。</p>
+      <a href="mailto:jiyixin169@gmail.com">jiyixin169@gmail.com</a>
+    </section>
+  </main>
+
+  <footer class="shell footer"><span>纪一心</span><div><a href="https://scholar.google.com/citations?user=I3UQhtIAAAAJ">Google Scholar</a><a href="./assets/homepage/Yixin_Ji_Public_CV.pdf">简历</a><a href="#top">返回顶部 <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>
